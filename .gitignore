@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime outputs written by Run.py
+experiments*/
+*.pth
+*.pt
+*.ckpt
+*.log
+loss.csv
+
+# Per-run metadata
+meta.txt
+paths.txt
+seed.txt
+command.txt
+code_version.txt
+args.json
